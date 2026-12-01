@@ -34,7 +34,7 @@
           lego-dns-provider = pkgs.buildGoModule {
             name = "lego-dns-provider";
             src = lib.cleanSource ./lego-dns-provider;
-            vendorHash = "sha256-A/t3ItMhYVCXmwZsR7ZcWAGwICp5Oh3Wt7/fMDgpw4M=";
+            vendorHash = "sha256-gRmfRd/fYItq7gu9IxgL2dI1P4mos4wwLzt7txA4X/c=";
           };
         }
       );
